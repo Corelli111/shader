@@ -1,21 +1,32 @@
 # shader
 
-Shaders pour Horizon / Minecraft.
+Shader pack Iris/OptiFine pour Horizon / Minecraft.
 
-## Spectra
+## Photon for Horizon
 
-Pack original pour Minecraft Java Edition 26.4.1 et Horizon shader API 0.2.
+Vrai pack de rendu basé sur Photon v1.4 et adapté pour Horizon par Ligmite.
 
-- Ciel atmosphérique jour, coucher de soleil et nuit
-- Glow des blocs émetteurs de lumière
-- Bloom léger et étalonnage colorimétrique
-- Sept options réglables
-- TAA et upscaling du moteur conservés
+- Ombres douces, GTAO/SSAO et ombres colorées
+- Eau avec vagues, reflets, réfration et caustiques
+- Nuages volumétriques, ciel atmosphérique et aurores
+- Bloom, profondeur de champ, motion blur, TAA et FXAA
+- Profils Low, Medium, High et Ultra dans les options du pack
 
 ### Télécharger
 
-[Télécharger Spectra 1.0.0](spectra-1.0.0.hshader)
+[Télécharger Photon-Horizon.zip](Photon-Horizon.zip)
 
-Installez le fichier dans le dossier `shaderpacks/` de Horizon, puis sélectionnez **Spectra** dans **Options > Video Settings > Shaders > Shader Packs**.
+1. Placez `Photon-Horizon.zip` dans le dossier `shaderpacks/` de Horizon, à côté de `options.txt`.
+2. Ouvrez **Options > Horizon Graphics > Shader Packs**.
+3. Sélectionnez **Photon-Horizon**, puis choisissez un profil dans **Shader Options...**.
 
-Le dossier `spectra/` contient les sources WGSL.
+### Crédits et licence
+
+Photon est de Benjamin Stott (« SixthSurge »), © 2021–2025. Le port pour Horizon est de Ligmite.
+
+- [Photon original](https://github.com/sixthsurge/photon)
+- [Port Horizon](https://github.com/Ligmite/Photon-Horizon)
+- [Licence Photon](LICENSE)
+- [Licence ACES](licenses/LICENSE-ACES.md)
+
+Le pack ne doit pas être vendu. Sa redistribution sur une plateforme qui rémunère les créateurs nécessite l’accord écrit de l’auteur.
